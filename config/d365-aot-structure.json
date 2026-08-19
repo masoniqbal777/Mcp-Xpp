@@ -1,0 +1,82 @@
+{
+  "aotStructure": {
+    "Data Types": {
+      "folderPatterns": ["DataTypes"],
+      "icon": "datatypes.ico",
+      "description": "Fundamental data type definitions for the application",
+      "children": ["Base Enums", "Base Enum Extensions", "Extended Data Types", "Extended Data Type Extensions"]
+    },
+    "Data Model": {
+      "folderPatterns": ["DataModel"],
+      "icon": "datamodel.ico",
+      "description": "Data storage and relationship definitions",
+      "children": ["Tables", "Table Extensions", "Views", "View Extensions", "Queries", "Query Extensions", "Data Entities", "Data Entity Extensions", "Composite Data Entities", "Aggregate Data Entities", "Maps", "Table Collections"]
+    },
+    "Code": {
+      "folderPatterns": ["Code"],
+      "icon": "code.ico",
+      "description": "Business logic and computational components",
+      "children": ["Classes", "Interfaces", "Macros"]
+    },
+    "User Interface": {
+      "folderPatterns": ["UserInterface"],
+      "icon": "userinterface.ico",
+      "description": "User interaction and presentation components",
+      "children": ["Forms", "Form Extensions", "Tiles", "Menus", "Menu Extensions", "Menu Items", "Menu Item Extensions"]
+    },
+    "Analytics": {
+      "folderPatterns": ["Analytics"],
+      "icon": "analytics.ico",
+      "description": "Business intelligence and reporting components",
+      "children": ["Perspectives", "Key Performance Indicators (KPI)", "Reports", "Aggregate Dimensions", "Aggregate Measurements"]
+    },
+    "Business Process and Workflow": {
+      "folderPatterns": ["BusinessProcessAndWorkflow"],
+      "icon": "workflow.ico",
+      "description": "Business process automation and workflow management",
+      "children": ["Workflows", "Workflow Types", "Workflow Approvals", "Workflow Tasks", "Workflow Categories"]
+    },
+    "Security": {
+      "folderPatterns": ["Security"],
+      "icon": "security.ico",
+      "description": "Access control and security management",
+      "children": ["Duties", "Privileges", "Roles", "Policies"]
+    },
+    "Configuration": {
+      "folderPatterns": ["Configuration"],
+      "icon": "configuration.ico",
+      "description": "System configuration and licensing",
+      "children": ["Configuration Keys", "Configuration Key Groups", "Security Keys", "License Codes"]
+    },
+    "Services": {
+      "folderPatterns": ["Services"],
+      "icon": "services.ico",
+      "description": "Web services and integration endpoints",
+      "children": ["Service Groups", "Services"]
+    },
+    "Label Files": {
+      "folderPatterns": ["LabelFiles"],
+      "icon": "LabelFiles.ico",
+      "description": "Localization and text resources",
+      "children": []
+    },
+    "Resources": {
+      "folderPatterns": ["Resources"],
+      "icon": "Resource.ico",
+      "description": "Images, files, and multimedia content",
+      "children": []
+    },
+    "References": {
+      "folderPatterns": ["References"],
+      "icon": "reference.ico",
+      "description": "External assembly and library references",
+      "children": []
+    },
+    "System Documentation": {
+      "folderPatterns": ["SystemDocumentation"],
+      "icon": "documentation.ico",
+      "description": "Technical documentation and help content",
+      "children": []
+    }
+  }
+}
